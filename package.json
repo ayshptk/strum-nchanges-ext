@@ -1,0 +1,8 @@
+{
+  "name": "strum-nchanges-ext",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "E2E GitHub-dependency extension package for strum-nchanges",
+  "main": "index.js",
+  "exports": "./index.js"
+}
